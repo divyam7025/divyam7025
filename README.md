@@ -44,7 +44,7 @@
 ---
 
 ### 📫 How to Reach Me  
-📧 **Email:** [achuarchana3747@gmail.com](mailto:achuarchana3747@gmail.com)
+📧 **Email:** [divyam01042003@gmail.com](mailto:divyam01042003@gmail.com)
 
 ---
 
