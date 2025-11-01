@@ -11,7 +11,7 @@
 
 ### 🧑‍💻 About Me  
 🚀 I'm a passionate developer with **1 year of experience** building dynamic web applications using **Python and Django**.  
-💼 Currently working as a **Django Developer at Infodawn, Pathanamthitta**.  
+💼 Currently working as a **Python Developer at Infodawn, Pathanamthitta**.  
 🌱 Continuously learning and upgrading my skills in **backend** and **full-stack development**.  
 🤝 Looking to collaborate on **open-source Django or Python projects**.  
 💬 Ask me about anything related to **Python, Django, or web development**.  
@@ -50,8 +50,8 @@
 
 ### ⚡ GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=archana7511&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=archana7511&theme=tokyonight" alt="GitHub Streak" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=divyam7025&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyam7025&theme=tokyonight" alt="GitHub Streak" height="160" />
 </p>
 
 ---
