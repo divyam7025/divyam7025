@@ -10,8 +10,8 @@
 ---
 
 ### 🧑‍💻 About Me  
-🚀 I'm a passionate developer with **1 year of experience** building dynamic web applications using **Python and Django**.  
-💼 Currently working as a **Python Developer at Infodawn, Pathanamthitta**.  
+🚀 I'm a passionate developer with **2 year of experience** building dynamic web applications using **Python and Django**.  
+💼 Currently working as a **Python Developer and trainer at Kerala Institute of Digital Education, Trivandrum**.  
 🌱 Continuously learning and upgrading my skills in **backend** and **full-stack development**.  
 🤝 Looking to collaborate on **open-source Django or Python projects**.  
 💬 Ask me about anything related to **Python, Django, or web development**.  
